@@ -23,7 +23,7 @@ jobs:
       - name: Validate content and assets
         run: python check_site.py
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
   deploy:
