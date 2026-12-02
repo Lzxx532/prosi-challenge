@@ -26,7 +26,7 @@ The website includes a newly synthesized birthday example and two original bench
 ## Sources and examples
 
 - Conference information and styling reference: https://2027.ieeeasli.org/ and https://2027.ieeeasli.org/call-for-challenge-proposals/ (consulted 2026-12-02).
-- The ASLI website's navy `#002855`, blue `#00629b`, Roboto / Open Sans typography, squared panels, and compact navigation inform the design. Teal `#007e83` distinguishes system responses and interactive elements.
+- The ASLI website’s navy `#002855`, IEEE blue `#00629b`, white masthead, navy navigation, dark banner, and blue–cyan ribbon artwork inform the design. The original vector background is `dist/assets/conference-waves.svg`. Teal `#007e83` distinguishes system speech. Roboto and Open Sans match the conference typography.
 - ASLI logo: https://2027.ieeeasli.org/wp-content/uploads/sites/9/2026/08/asli-2027-logo.jpg (links to the conference; it is not a ProSI ownership mark).
 - “A birthday surprise” adapts the setting of backchannel V2 sample 266 with more conversational wording, approved by the user. Its Mandarin audio was newly synthesized with Qwen3-TTS; the original benchmark sample is untouched. A local pause operator extends the quiet gap after that sentence to 0.9 seconds. The highlighted pause follows “都这么多年了，他们居然还记得我爱吃这个” and precedes the continuation about making a wish. The player offers a shortcut to hear that moment in context.
 - “Rehearsing a talk” and “A suspicious email at work” develop the two scenarios in the challenge proposal. The rehearsal includes the user's prior request for hints; the email example shows an interruption before a password is entered.

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 560" fill="none">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1600" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#000b24"/>
+      <stop offset=".55" stop-color="#001331"/>
+      <stop offset="1" stop-color="#002855"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="1000" y1="80" x2="1420" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00629b" stop-opacity=".16"/>
+      <stop offset=".65" stop-color="#0085a8" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#00a6b3" stop-opacity=".26"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1600v560H0z"/>
+  <path fill="url(#ribbon)" d="M1400-100c-65 158-128 247-276 335-125 76-138 181-164 325h350c-32-105-4-179 101-243 128-77 196-188 241-417z"/>
+  <path stroke="#007c9e" stroke-opacity=".45" stroke-width="23" d="M1485-60c-90 215-146 278-280 360-93 58-129 139-132 260"/>
+  <path stroke="#00a6b3" stroke-opacity=".25" stroke-width="7" d="M1530-40c-85 220-148 294-282 377-90 56-121 130-115 223"/>
+  <path stroke="#00629b" stroke-opacity=".35" stroke-width="63" d="M-100 430c275-100 465-42 615 73 106 81 176 84 289 57"/>
+  <path stroke="#0085a8" stroke-opacity=".48" stroke-width="11" d="M-100 459c277-100 450-48 617 76 92 68 177 71 279 42"/>
+</svg>
