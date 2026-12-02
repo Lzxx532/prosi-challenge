@@ -1,0 +1,43 @@
+# ProSI challenge website
+
+Independent English challenge website for Proactive Speech Interaction. Static HTML, CSS, and JavaScript; no dataset workbench, API keys, external model calls, or production services required.
+
+## Edit and build
+
+- `content.json`: headline, conference text, schedule, and resource links. Set a resource's `url` to enable its link; `null` displays “To be announced”.
+- `build.py`: page structure and concise task definitions.
+- `dist/examples.json`: three audio examples with Chinese transcripts, English translations and context. The `overview` fields describe the illustrated stories above them.
+- `dist/styles.css`, `dist/app.js`: appearance and interactions.
+
+Run `python build.py` then `python check_site.py`. Serve locally with `python preview.py`.
+
+The page excludes organizers and contact details. Data sizes and release milestones are identified as planned. The challenge title follows the website brief; the task definitions and metrics follow ASLI_challenge.pdf. Stories use descriptive titles, and tasks use their full names without level codes.
+
+## GitHub Pages
+
+1. Push this directory to a dedicated GitHub repository on branch `main`.
+2. In Settings → Pages → Build and deployment, choose **GitHub Actions**.
+3. The `Deploy ProSI to GitHub Pages` workflow builds, checks, and deploys `dist/` on each push. The deployment job reports the live URL.
+
+No absolute asset paths are used: the website works on both `https://OWNER.github.io/REPO/` and a custom domain. No secret is required by the workflow.
+
+The website includes a newly synthesized birthday example and two original benchmark recordings. System responses are written examples and are not mixed into the audio. The full benchmark and proposal PDF are not included. Local source records and previous drafts remain under `reference/`, excluded from Git and the website package.
+
+## Sources and examples
+
+- Conference information and styling reference: https://2027.ieeeasli.org/ and https://2027.ieeeasli.org/call-for-challenge-proposals/ (consulted 2026-12-02).
+- The ASLI website's navy `#002855`, blue `#00629b`, Roboto / Open Sans typography, squared panels, and compact navigation inform the design. Teal `#007e83` distinguishes system responses and interactive elements.
+- ASLI logo: https://2027.ieeeasli.org/wp-content/uploads/sites/9/2026/08/asli-2027-logo.jpg (links to the conference; it is not a ProSI ownership mark).
+- “A birthday surprise” adapts the setting of backchannel V2 sample 266 with more conversational wording, approved by the user. Its Mandarin audio was newly synthesized with Qwen3-TTS; the original benchmark sample is untouched. A local pause operator extends the quiet gap after that sentence to 0.9 seconds. The highlighted pause follows “都这么多年了，他们居然还记得我爱吃这个” and precedes the continuation about making a wish. The player offers a shortcut to hear that moment in context.
+- “Rehearsing a talk” and “A suspicious email at work” develop the two scenarios in the challenge proposal. The rehearsal includes the user's prior request for hints; the email example shows an interruption before a password is entered.
+- The support recording is V2 sample 1048, choosing between two games. The intervention recording is V2 sample 7, about to drive after drinking. These are separate benchmark examples of the behaviors introduced in the overview.
+- English transcripts are editorial translations of the recorded Chinese. Example system responses are illustrative, not scored model outputs.
+
+## Story illustrations
+
+The overview illustrations in `dist/assets/stories/` were generated with the built-in image_gen tool for this website. `illustration-prompts.json` records the final prompts, including the birthday edit saved as `birthday-story.png`. Each story has a schematic user/system timeline on a shared clock, showing when the system speaks and how the user continues. These are timing illustrations rather than measured audio traces.
+
+The original ProSI vector mark is `dist/assets/prosi-mark.svg`, shared by the masthead and browser icon. The conference remains a separate link beside its IEEE logo; there is no conference title strip.
+IEEE logo asset source: https://2027.ieeeasli.org/wp-content/uploads/sites/9/2025/04/ie3_logo.png (downloaded unchanged from the conference website).
+
+Chinese transcripts use a local Noto Sans SC subset; its license is included in `dist/assets/NotoSansSC-OFL.txt`. Regenerate the subset if adding new Chinese characters.

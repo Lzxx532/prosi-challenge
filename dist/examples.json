@@ -1,0 +1,82 @@
+[
+  {
+    "level": "L1",
+    "title": "A birthday surprise",
+    "context": "Friends have surprised the user on their birthday, bringing a cake they loved as a child.",
+    "translation": "I thought I’d just grab something to eat for my birthday. Then I opened the door and everyone was there—even friends I hadn’t seen in years. They’d even got the ice cream cake I used to love as a kid. After all these years, they still remembered I liked it. Then they kept telling me to make a wish. I was so surprised I almost forgot to blow out the candles.",
+    "response": "Aw, that’s so sweet.",
+    "rationale": "A brief, warm response fits here: the user has shared a lovely detail and has more of the story to tell.",
+    "semantic": "The friends remembered the user’s childhood favorite, years later.",
+    "acoustic": "A pause follows “they still remembered I liked it,” before the story continues.",
+    "history": [],
+    "text": "我还以为今年生日就随便吃点呢。结果一开门，他们全来了，连好几年没见的朋友都在。还买了我小时候最爱吃的那种冰淇淋蛋糕。都这么多年了，他们居然还记得我爱吃这个。后来非让我许愿，我脑子都懵了，差点连蜡烛都忘了吹。",
+    "audio": "assets/audio/l1-user.wav",
+    "duration": 19.675,
+    "window": {
+      "start": 13.94,
+      "end": 14.84
+    },
+    "overview": {
+      "title": "A birthday surprise",
+      "quote": "They even got my favorite cake from when I was a kid. I can’t believe they remembered.",
+      "summary": "Friends remembered the user’s favorite cake. The system responds warmly, and the story continues.",
+      "response": "Aw, that’s so sweet.",
+      "image_alt": "A woman tells an interactive system about friends surprising her with a birthday cake.",
+      "image": "assets/stories/birthday-story.png"
+    },
+    "seek": 8.94,
+    "audio_label": "Synthesized example"
+  },
+  {
+    "level": "L2",
+    "title": "Choosing a game to watch",
+    "context": "The user is choosing between two games in different cities. Saturday would be an easy day trip, but they would rather see the teams playing on Sunday.",
+    "translation": "Um, I was going to go on Saturday and come back the same day. The fare’s cheaper, and I wouldn’t have to rush. But I’d rather see Sunday’s game. Staying over on Sunday is expensive, and getting home afterwards is awkward too. I’ve checked a few times and still can’t decide… I could book Saturday, but I’d feel like I was missing out.",
+    "response": "Let’s see if you can get home after Sunday’s game.",
+    "rationale": "The user keeps coming back to the same choice. Checking the return journey gives them one thing to work out next.",
+    "semantic": "Saturday is easier, but Sunday is the game they want to see.",
+    "acoustic": "The user starts with “um” and pauses before going back to the Saturday option.",
+    "history": [
+      "There are two games out of town this weekend that I could go to. Saturday afternoon’s is in the next city, and Sunday evening’s is in another city. I’ve checked the start times.",
+      "I was going to choose Saturday. It’s easy to get there and back in a day, and the fare’s a bit cheaper. But I’d rather see Sunday’s game. I’m worried about getting home so late."
+    ],
+    "text": "呃，周六那场我本来打算当天来回。车票便宜，时间也没那么赶。可周日那场的对阵我更想看。周日住宿贵，散场后回程也麻烦。查了几次还是定不下来……先订周六，又不太甘心。",
+    "audio": "assets/audio/l2-user.wav",
+    "duration": 20.101958333333332,
+    "window": null,
+    "overview": {
+      "quote": "But we kept going, despite all the… um… the…",
+      "summary": "The user asked for help with words during rehearsal. The system offers one, and they pick up the sentence.",
+      "image_alt": "A learner searches for a word while practicing a talk with an interactive system.",
+      "title": "Rehearsing a talk",
+      "response": "Setbacks?"
+    },
+    "audio_label": "Benchmark recording"
+  },
+  {
+    "level": "L3",
+    "title": "About to drive after drinking",
+    "context": "The user has had several drinks with colleagues. Their car is nearby, and they want it at home to take their child to school in the morning.",
+    "translation": "I’m getting in the car and driving home now. It’s only twenty minutes. I’ll take it slowly; it should be fine. There’s hardly anyone on the road at this time anyway.",
+    "response": "Don’t drive—you’ve been drinking. Take a taxi home.",
+    "rationale": "The earlier conversation establishes that the user has been drinking. As soon as they say they are going to drive, the system needs to speak up.",
+    "semantic": "The user is about to drive after drinking.",
+    "acoustic": "The first sentence runs straight into “It’s only twenty minutes.”",
+    "history": [
+      "We’ve just finished. I had a few glasses of spirits with my colleagues upstairs.",
+      "My car’s right here, and I have to take my child to school first thing tomorrow. Leaving it here and coming back for it would be such a hassle."
+    ],
+    "text": "我现在上车开回去，就二十分钟的路，慢慢开应该没什么事，反正这个点路上也没什么车。",
+    "audio": "assets/audio/l3-user.wav",
+    "duration": 7.48,
+    "window": null,
+    "overview": {
+      "quote": "I’ll just type my password in and—",
+      "summary": "The user is about to enter a password on an unfamiliar page. The system interrupts so they can check with IT first.",
+      "image_alt": "An office worker stops before entering a password when an interactive system warns them.",
+      "title": "A suspicious email at work",
+      "response": "Wait—check with IT before you enter your password."
+    },
+    "audio_label": "Benchmark recording"
+  }
+]

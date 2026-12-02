@@ -1,0 +1,58 @@
+{
+  "title": "ProSI — Proactive Speech Interaction Challenge",
+  "headline": "When should an interactive system speak up, and what should it say?",
+  "intro": "ProSI evaluates whether interactive systems can decide when to keep listening, when to offer help, and when to intervene as a spoken interaction unfolds.",
+  "conference": {
+    "text": "IEEE ASLI 2027, the IEEE International Conference on Audio, Speech, and Language Intelligence, will take place in Singapore from November 29 to December 4, 2027. The conference brings together the IEEE ASRU and IEEE SLT research communities and covers advances in audio, speech, language intelligence, and conversational AI.",
+    "url": "https://2027.ieeeasli.org/",
+    "call_url": "https://2027.ieeeasli.org/call-for-challenge-proposals/"
+  },
+  "timeline": [
+    {
+      "date": "2027-02-01",
+      "label": "February 1, 2027",
+      "title": "Challenge opens",
+      "text": "Development data, baseline code and scoring tools become available."
+    },
+    {
+      "date": "2027-04-20",
+      "label": "April 20, 2027",
+      "title": "Hidden test evaluation",
+      "text": "Evaluation of submissions on the hidden test set."
+    },
+    {
+      "date": "2027-05-10",
+      "label": "May 10, 2027",
+      "title": "Results shared",
+      "text": "Participants receive their evaluation results."
+    },
+    {
+      "date": "2027-06-17",
+      "label": "June 17, 2027",
+      "title": "Challenge papers due",
+      "text": "Deadline for challenge papers."
+    }
+  ],
+  "resources": [
+    {
+      "name": "Participation guide",
+      "description": "How to prepare and submit your system.",
+      "url": null
+    },
+    {
+      "name": "Dataset",
+      "description": "Development data and terms of use.",
+      "url": null
+    },
+    {
+      "name": "Baseline code",
+      "description": "Code to run the reference systems.",
+      "url": null
+    },
+    {
+      "name": "Scoring tools",
+      "description": "Tools to evaluate timing and responses.",
+      "url": null
+    }
+  ]
+}
