@@ -60,8 +60,8 @@
       "name": "Haizhou Li",
       "role": "Professor",
       "affiliations": [
-        "Shenzhen Loop Area Institute",
-        "The Chinese University of Hong Kong, Shenzhen"
+        "The Chinese University of Hong Kong, Shenzhen",
+        "Shenzhen Loop Area Institute"
       ],
       "email": "haizhouli@slai.edu.cn",
       "photo": "assets/team/haizhou-li.jpg",
@@ -77,6 +77,16 @@
       "email": "zhangmin2021@hit.edu.cn",
       "photo": "assets/team/min-zhang.png",
       "profile": "https://zhangmin-nlp-ai.github.io/"
+    },
+    {
+      "name": "Zheng-Hua Tan",
+      "role": "Professor",
+      "affiliations": [
+        "Aalborg University, Denmark"
+      ],
+      "email": "zt@es.aau.dk",
+      "photo": "assets/team/zheng-hua-tan.jpg",
+      "profile": "https://zhenghuatan.es.aau.dk/"
     },
     {
       "name": "Baotian Hu",
@@ -119,27 +129,7 @@
         "Shenzhen Loop Area Institute"
       ],
       "email": "liuzhenyuhit@gmail.com",
-      "photo": null,
-      "profile": null
-    },
-    {
-      "name": "Bo Chen",
-      "role": null,
-      "affiliations": [
-        "Central Media Technology Institute, Huawei"
-      ],
-      "email": "chenbo218@huawei.com",
-      "photo": null,
-      "profile": null
-    },
-    {
-      "name": "Tianxiang Cao",
-      "role": null,
-      "affiliations": [
-        "Central Media Technology Institute, Huawei"
-      ],
-      "email": "caotianxiang@huawei.com",
-      "photo": null,
+      "photo": "assets/team/zhenyu-liu.jpg",
       "profile": null
     },
     {
@@ -149,7 +139,7 @@
         "Harbin Institute of Technology, Shenzhen"
       ],
       "email": "liuliuzexian0@gmail.com",
-      "photo": null,
+      "photo": "assets/team/zexian-liu.jpg",
       "profile": null
     }
   ]

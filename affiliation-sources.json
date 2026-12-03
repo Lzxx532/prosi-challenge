@@ -1,0 +1,84 @@
+{
+  "checked_on": "2026-12-03",
+  "members": [
+    {
+      "name": "Haizhou Li",
+      "affiliations": [
+        "The Chinese University of Hong Kong, Shenzhen",
+        "Shenzhen Loop Area Institute"
+      ],
+      "basis": "explicit_biography_order",
+      "sources": [
+        "https://www.slai.edu.cn/en/teacher/139",
+        "https://sai.cuhk.edu.cn/en/teacher/102"
+      ],
+      "note": "SLAI Biography paragraph names CUHK-Shenzhen before SLAI. The Work Experience list on that page uses a different order; the biography paragraph is followed as requested."
+    },
+    {
+      "name": "Min Zhang",
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen",
+        "Shenzhen Loop Area Institute"
+      ],
+      "basis": "personal_profile_plus_institutional_confirmation",
+      "sources": [
+        "https://zhangmin-nlp-ai.github.io/",
+        "https://zhangmin-nlp-ai.github.io/Pesonel-Information/",
+        "https://www.slai.edu.cn/en/article/299"
+      ],
+      "note": "Personal homepage and employment section foreground HIT Shenzhen; they do not list SLAI. SLAI official event recap confirms the joint appointment. Retain HIT Shenzhen then SLAI; a two-institution ordering is not explicitly given in the personal biography."
+    },
+    {
+      "name": "Baotian Hu",
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen",
+        "Shenzhen Loop Area Institute"
+      ],
+      "basis": "biography_plus_employment_confirmation",
+      "sources": [
+        "https://homepage.hit.edu.cn/hubaotian",
+        "https://www.slai.edu.cn/en/teacher/142"
+      ],
+      "note": "HIT homepage identifies current HIT Shenzhen employment. SLAI Biography paragraph foregrounds HIT; the employment section confirms SLAI and HIT positions but lists SLAI first. Retain HIT Shenzhen then SLAI based on the biography, rather than the reverse-chronological employment list."
+    },
+    {
+      "name": "Zhengjun Yue",
+      "affiliations": [
+        "Shenzhen Loop Area Institute",
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "basis": "explicit_personal_biography_order",
+      "sources": [
+        "https://zhengjunyue.github.io/"
+      ],
+      "note": "Short Bio explicitly lists SLAI before CUHK-Shenzhen. Retain that order."
+    },
+    {
+      "name": "Yunxin Li",
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen",
+        "Shenzhen Loop Area Institute"
+      ],
+      "basis": "personal_profile_plus_author_affiliations",
+      "sources": [
+        "https://yunxinli.github.io/",
+        "https://homepage.hit.edu.cn/liyunxin",
+        "https://aclanthology.org/2026.acl-long.419.pdf"
+      ],
+      "note": "About Me identifies HIT Shenzhen; it does not explicitly list a concurrent SLAI appointment. Retain the supplied SLAI affiliation in second place; the linked ACL paper lists this author with HIT Shenzhen followed by SLAI. This is not an explicitly ordered two-institution personal biography."
+    },
+    {
+      "name": "Zhenyu Liu",
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen",
+        "Shenzhen Loop Area Institute"
+      ],
+      "basis": "institutional_author_introduction",
+      "sources": [
+        "https://www.slai.edu.cn/zh-hans/article/538",
+        "https://aclanthology.org/2026.acl-long.419.pdf"
+      ],
+      "note": "No matching personal biography found. SLAI official award announcement identifies him as a jointly supervised PhD student and names HIT Shenzhen before SLAI. The author email and affiliations on the ACL paper identify the same researcher and support that order. Do not use unrelated same-name profiles."
+    }
+  ]
+}

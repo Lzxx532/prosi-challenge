@@ -9,9 +9,11 @@ Independent English challenge website for Proactive Speech Interaction. Static H
 - `dist/examples.json`: three audio examples with Chinese transcripts, English translations and context. The `overview` fields describe the illustrated stories above them.
 - `dist/styles.css`, `dist/app.js`: appearance and interactions.
 
+The final header link, Data Download, leads to the Dataset resource. Set that resource’s `url` in `content.json` to enable the Download dataset button; until then it remains disabled.
+
 Run `python build.py` then `python check_site.py`. Serve locally with `python preview.py`.
 
-The Organising Team section lists the nine members in the supplied order, with names, affiliations and email links. Available portraits are stored in `dist/assets/team/`; members awaiting a supplied photo use their initials. Update `organising_team` in `content.json` to change a portrait or profile. Data sizes and release milestones are identified as planned. The challenge title follows the website brief; the task definitions and metrics follow ASLI_challenge.pdf. Stories use descriptive titles, and tasks use their full names without level codes.
+The Organising Team section lists eight members, with Zheng-Hua Tan after Min Zhang and before Baotian Hu, with names, affiliations and email links. All eight portraits are stored in `dist/assets/team/`. Zhenyu Liu and Zexian Liu use the supplied photographs. Update `organising_team` in `content.json` to change a portrait or profile. Data sizes and release milestones are identified as planned. The challenge title follows the website brief; the task definitions and metrics follow ASLI_challenge.pdf. Stories use descriptive titles, and tasks use their full names without level codes.
 
 ## GitHub Pages
 
@@ -44,4 +46,8 @@ Chinese transcripts use a local Noto Sans SC subset; its license is included in 
 
 ## Organising team portraits
 
-Member names, titles, affiliations and emails follow the supplied organiser list. Portraits are copied from the corresponding institutional or personal profile, with source URLs in `dist/assets/team/sources.json`. Portraits are separate from the website source-code license. Missing photos remain initials until supplied.
+Member names, titles, affiliations and emails follow the supplied organiser list. Portraits come from the corresponding institutional or personal profile, or were supplied directly for Zhenyu Liu and Zexian Liu. Provenance is recorded in `dist/assets/team/sources.json`. Portraits are separate from the website source-code license. Missing photos remain initials until supplied.
+
+## Affiliation order
+
+The multi-institution affiliation review is recorded in `affiliation-sources.json`. Haizhou Li and Zhengjun Yue follow explicitly ordered biography paragraphs. For the other members, the record distinguishes personal-profile evidence from institutional announcements and author affiliations; it does not treat employment chronology as a preferred affiliation order. Only the supplied institutions are displayed.

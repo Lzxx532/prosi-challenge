@@ -12,6 +12,12 @@
     "image_url": "https://homepage.hit.edu.cn/file/showHP.do?d=5569bc018bd64421aa32c6a80963bf5f&h=204&w=200"
   },
   {
+    "name": "Zheng-Hua Tan",
+    "file": "zheng-hua-tan.jpg",
+    "profile_url": "https://zhenghuatan.es.aau.dk/",
+    "image_url": "https://zhenghuatan.blog.aau.dk/wp-content/uploads/sites/40/2024/08/rs09-Z_Tan-1.jpg"
+  },
+  {
     "name": "Baotian Hu",
     "file": "baotian-hu.png",
     "profile_url": "https://homepage.hit.edu.cn/hubaotian",
@@ -28,5 +34,15 @@
     "file": "yunxin-li.png",
     "profile_url": "https://homepage.hit.edu.cn/liyunxin",
     "image_url": "https://homepage.hit.edu.cn/file/showHP.do?d=11d1002531ef4f2b803f2fa6b9d5aec8&&w=200&&h=204"
+  },
+  {
+    "name": "Zhenyu Liu",
+    "file": "zhenyu-liu.jpg",
+    "source": "User-provided portrait"
+  },
+  {
+    "name": "Zexian Liu",
+    "file": "zexian-liu.jpg",
+    "source": "User-provided portrait"
   }
 ]

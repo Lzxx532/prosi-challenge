@@ -75,6 +75,8 @@
 .team-member h3{font-size:1.375rem;letter-spacing:-.015em;margin:0 0 8px}.team-member h3 a{color:var(--navy);text-decoration:none}.team-member h3 a:hover{text-decoration:underline;color:var(--blue)}
 .team-role{font-size:.9375rem;color:var(--muted);margin:0 0 10px}.team-affiliations{font-size:1rem;line-height:1.65;margin:0 0 14px}.team-affiliations span{display:block}.team-affiliations span+span{margin-top:3px}
 .team-email{margin-top:auto;font-size:.9375rem;text-decoration:underline;text-underline-offset:4px}
-@media(min-width:761px) and (max-width:1000px){nav a{font-size:.8rem;padding-inline:9px;letter-spacing:.025em}}
+@media(min-width:761px) and (max-width:1000px){nav a{font-size:.8rem;padding-inline:6px;letter-spacing:.025em}}
 @media(max-width:960px){.team-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 24px}}
 @media(max-width:540px){.team-grid{grid-template-columns:1fr;gap:26px;margin-top:30px}.team-member{display:grid;grid-template-columns:88px minmax(0,1fr);column-gap:20px;text-align:left;align-items:start;padding:0 0 24px}.team-portrait{grid-column:1;grid-row:1/5;width:88px;height:100px;margin:0}.team-initials{font-size:1.6rem}.team-member h3,.team-role,.team-affiliations,.team-email{grid-column:2}.team-member h3{font-size:1.25rem}.team-role{margin-bottom:7px}.team-affiliations{margin-bottom:10px;font-size:.9375rem}.team-email{justify-self:start}}
+
+.resource .download-link{align-self:flex-start;margin:0 0 12px;text-decoration:none}.resource .download-link:disabled{opacity:.65}
