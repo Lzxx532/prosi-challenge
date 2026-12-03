@@ -13,7 +13,7 @@ The final header link, Data Download, leads to the Dataset resource. Set that re
 
 Run `python build.py` then `python check_site.py`. Serve locally with `python preview.py`.
 
-The Organising Team section lists eight members, with Zheng-Hua Tan after Min Zhang and before Baotian Hu, with names, affiliations and email links. All eight portraits are stored in `dist/assets/team/`. Zhenyu Liu and Zexian Liu use the supplied photographs. Update `organising_team` in `content.json` to change a portrait or profile. Data sizes and release milestones are identified as planned. The challenge title follows the website brief; the task definitions and metrics follow ASLI_challenge.pdf. Stories use descriptive titles, and tasks use their full names without level codes.
+The Organising Team section lists ten members, with Zheng-Hua Tan after Min Zhang and before Baotian Hu, with names, affiliations and email links. Bo Chen and Tianxiang Cao from Central Media Technology Institute, Huawei appear after the faculty members and before the students; their cards use initials without photographs. The other eight portraits are stored in `dist/assets/team/`. Zhenyu Liu and Zexian Liu use the supplied photographs. Update `organising_team` in `content.json` to change a portrait or profile. Data sizes and release milestones are identified as planned. The challenge title follows the website brief; the task definitions and metrics follow ASLI_challenge.pdf. Stories use descriptive titles, and tasks use their full names without level codes.
 
 ## GitHub Pages
 

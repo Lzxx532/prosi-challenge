@@ -28,7 +28,7 @@ assert len(p.audio)==3
 assert all('autoplay' not in a for a in p.audio)
 assert not re.search(r'\bL[123]\b', ' '.join(p.text)), 'Use task names and story titles on the page'
 team=json.loads((ROOT/'content.json').read_text())['organising_team']
-assert len(team)==8 and 'organising-team' in p.ids
+assert len(team)==10 and 'organising-team' in p.ids
 assert text.count('class="team-member"')==len(team)
 for member in team:
     assert member['name'] in text
@@ -53,4 +53,4 @@ for x in cases:
         assert 0<=x['window']['start']<x['window']['end']<duration
         assert x['seek']<x['window']['start']
 assert 'bc-demo.wav' not in text
-print('PASS: links, assets, task metrics, recordings, backchannel window, and eight organising team members.')
+print(f'PASS: links, assets, task metrics, recordings, backchannel window, and {len(team)} organising team members.')
