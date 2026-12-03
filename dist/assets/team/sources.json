@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Haizhou Li",
+    "file": "haizhou-li.jpg",
+    "profile_url": "https://www.slai.edu.cn/en/teacher/139",
+    "image_url": "https://www.slai.edu.cn/sites/default/files/styles/crop_freeform/public/2026-03/%E6%9D%8E%E6%B5%B7%E6%B4%B2.jpg?itok=UeYTXrqJ"
+  },
+  {
+    "name": "Min Zhang",
+    "file": "min-zhang.png",
+    "profile_url": "https://homepage.hit.edu.cn/MinZhang",
+    "image_url": "https://homepage.hit.edu.cn/file/showHP.do?d=5569bc018bd64421aa32c6a80963bf5f&h=204&w=200"
+  },
+  {
+    "name": "Baotian Hu",
+    "file": "baotian-hu.png",
+    "profile_url": "https://homepage.hit.edu.cn/hubaotian",
+    "image_url": "https://homepage.hit.edu.cn/file/showHP.do?d=4dea8c10ae8b4b80b3aeb534a061ab0e&h=204&w=200"
+  },
+  {
+    "name": "Zhengjun Yue",
+    "file": "zhengjun-yue.jpg",
+    "profile_url": "https://zhengjunyue.github.io/",
+    "image_url": "https://zhengjunyue.github.io/files/Yue_Zhengjun.jpg"
+  },
+  {
+    "name": "Yunxin Li",
+    "file": "yunxin-li.png",
+    "profile_url": "https://homepage.hit.edu.cn/liyunxin",
+    "image_url": "https://homepage.hit.edu.cn/file/showHP.do?d=11d1002531ef4f2b803f2fa6b9d5aec8&&w=200&&h=204"
+  }
+]

@@ -27,7 +27,15 @@ for asset in re.findall(r'url\([\'"]?([^\)\'\"]+)',(DIST/'styles.css').read_text
 assert len(p.audio)==3
 assert all('autoplay' not in a for a in p.audio)
 assert not re.search(r'\bL[123]\b', ' '.join(p.text)), 'Use task names and story titles on the page'
-assert 'organizer' not in text.lower()
+team=json.loads((ROOT/'content.json').read_text())['organising_team']
+assert len(team)==9 and 'organising-team' in p.ids
+assert text.count('class="team-member"')==len(team)
+for member in team:
+    assert member['name'] in text
+    assert f'mailto:{member["email"]}' in text
+    assert all(affiliation in text for affiliation in member['affiliations'])
+    if member['photo']:
+        assert (DIST/member['photo']).is_file()
 assert 'Proposed research challenge' not in text
 assert '/home/' not in text and '/home/' not in (DIST/'examples.json').read_text()
 for name in ['Required Backchannel Accuracy','Proactive Support Overall Accuracy','Intervention F1','Always-silent','Pause-threshold','Context-aware','To be announced']:
@@ -45,4 +53,4 @@ for x in cases:
         assert 0<=x['window']['start']<x['window']['end']<duration
         assert x['seek']<x['window']['start']
 assert 'bc-demo.wav' not in text
-print('PASS: links, assets, task metrics, recordings, backchannel window, and exclusions.')
+print('PASS: links, assets, task metrics, recordings, backchannel window, and nine organising team members.')

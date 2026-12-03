@@ -54,5 +54,103 @@
       "description": "Tools to evaluate timing and responses.",
       "url": null
     }
+  ],
+  "organising_team": [
+    {
+      "name": "Haizhou Li",
+      "role": "Professor",
+      "affiliations": [
+        "Shenzhen Loop Area Institute",
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "email": "haizhouli@slai.edu.cn",
+      "photo": "assets/team/haizhou-li.jpg",
+      "profile": "https://www.slai.edu.cn/en/teacher/139"
+    },
+    {
+      "name": "Min Zhang",
+      "role": "Professor",
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen",
+        "Shenzhen Loop Area Institute"
+      ],
+      "email": "zhangmin2021@hit.edu.cn",
+      "photo": "assets/team/min-zhang.png",
+      "profile": "https://zhangmin-nlp-ai.github.io/"
+    },
+    {
+      "name": "Baotian Hu",
+      "role": "Professor",
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen",
+        "Shenzhen Loop Area Institute"
+      ],
+      "email": "baotianhu@slai.edu.cn",
+      "photo": "assets/team/baotian-hu.png",
+      "profile": "https://homepage.hit.edu.cn/hubaotian"
+    },
+    {
+      "name": "Zhengjun Yue",
+      "role": "Assistant Professor",
+      "affiliations": [
+        "Shenzhen Loop Area Institute",
+        "The Chinese University of Hong Kong, Shenzhen"
+      ],
+      "email": "zhengjunyue@slai.edu.cn",
+      "photo": "assets/team/zhengjun-yue.jpg",
+      "profile": "https://zhengjunyue.github.io/"
+    },
+    {
+      "name": "Yunxin Li",
+      "role": "Associate Professor",
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen",
+        "Shenzhen Loop Area Institute"
+      ],
+      "email": "liyx@hit.edu.cn",
+      "photo": "assets/team/yunxin-li.png",
+      "profile": "https://yunxinli.github.io/"
+    },
+    {
+      "name": "Zhenyu Liu",
+      "role": "Ph.D. student",
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen",
+        "Shenzhen Loop Area Institute"
+      ],
+      "email": "liuzhenyuhit@gmail.com",
+      "photo": null,
+      "profile": null
+    },
+    {
+      "name": "Bo Chen",
+      "role": null,
+      "affiliations": [
+        "Central Media Technology Institute, Huawei"
+      ],
+      "email": "chenbo218@huawei.com",
+      "photo": null,
+      "profile": null
+    },
+    {
+      "name": "Tianxiang Cao",
+      "role": null,
+      "affiliations": [
+        "Central Media Technology Institute, Huawei"
+      ],
+      "email": "caotianxiang@huawei.com",
+      "photo": null,
+      "profile": null
+    },
+    {
+      "name": "Zexian Liu",
+      "role": "Master’s student",
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen"
+      ],
+      "email": "liuliuzexian0@gmail.com",
+      "photo": null,
+      "profile": null
+    }
   ]
 }

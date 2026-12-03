@@ -4,14 +4,14 @@ Independent English challenge website for Proactive Speech Interaction. Static H
 
 ## Edit and build
 
-- `content.json`: headline, conference text, schedule, and resource links. Set a resource's `url` to enable its link; `null` displays “To be announced”.
+- `content.json`: headline, conference text, schedule, resource links, and the organising team. Set a resource's `url` to enable its link; `null` displays “To be announced”.
 - `build.py`: page structure and concise task definitions.
 - `dist/examples.json`: three audio examples with Chinese transcripts, English translations and context. The `overview` fields describe the illustrated stories above them.
 - `dist/styles.css`, `dist/app.js`: appearance and interactions.
 
 Run `python build.py` then `python check_site.py`. Serve locally with `python preview.py`.
 
-The page excludes organizers and contact details. Data sizes and release milestones are identified as planned. The challenge title follows the website brief; the task definitions and metrics follow ASLI_challenge.pdf. Stories use descriptive titles, and tasks use their full names without level codes.
+The Organising Team section lists the nine members in the supplied order, with names, affiliations and email links. Available portraits are stored in `dist/assets/team/`; members awaiting a supplied photo use their initials. Update `organising_team` in `content.json` to change a portrait or profile. Data sizes and release milestones are identified as planned. The challenge title follows the website brief; the task definitions and metrics follow ASLI_challenge.pdf. Stories use descriptive titles, and tasks use their full names without level codes.
 
 ## GitHub Pages
 
@@ -41,3 +41,7 @@ The original ProSI vector mark is `dist/assets/prosi-mark.svg`, shared by the ma
 IEEE logo asset source: https://2027.ieeeasli.org/wp-content/uploads/sites/9/2025/04/ie3_logo.png (downloaded unchanged from the conference website).
 
 Chinese transcripts use a local Noto Sans SC subset; its license is included in `dist/assets/NotoSansSC-OFL.txt`. Regenerate the subset if adding new Chinese characters.
+
+## Organising team portraits
+
+Member names, titles, affiliations and emails follow the supplied organiser list. Portraits are copied from the corresponding institutional or personal profile, with source URLs in `dist/assets/team/sources.json`. Portraits are separate from the website source-code license. Missing photos remain initials until supplied.
