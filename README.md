@@ -39,7 +39,7 @@ The website includes a newly synthesized birthday example and two original bench
 
 The overview illustrations in `dist/assets/stories/` were generated with the built-in image_gen tool for this website. `illustration-prompts.json` records the final prompts, including the birthday edit saved as `birthday-story.png`. Each story has a schematic user/system timeline on a shared clock, showing when the system speaks and how the user continues. These are timing illustrations rather than measured audio traces.
 
-The original ProSI vector mark is `dist/assets/prosi-mark.svg`, shared by the masthead and browser icon. The conference remains a separate link beside its IEEE logo; there is no conference title strip.
+The masthead uses the supplied horizontal ProSI logo, `dist/assets/ProSI主动语音交互徽标-1.png`, at responsive sizes. The original vector mark, `dist/assets/prosi-mark.svg`, remains the browser icon. The conference remains a separate link beside its IEEE logo; there is no conference title strip.
 IEEE logo asset source: https://2027.ieeeasli.org/wp-content/uploads/sites/9/2025/04/ie3_logo.png (downloaded unchanged from the conference website).
 
 Chinese transcripts use a local Noto Sans SC subset; its license is included in `dist/assets/NotoSansSC-OFL.txt`. Regenerate the subset if adding new Chinese characters.
