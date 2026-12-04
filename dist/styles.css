@@ -25,8 +25,9 @@
 .brand{display:block;width:360px;max-width:calc(100% - 190px);min-width:0;flex-shrink:1}.prosi-wordmark{display:block;width:100%;height:auto}
 .masthead{gap:24px}.conference-link{display:flex;align-items:center;gap:12px;padding:10px 0 10px 22px;border-left:1px solid var(--line);font-family:Roboto,Arial,sans-serif;font-size:.875rem;font-weight:500;text-decoration:none;color:var(--navy)}
 .conference-link img{display:block;width:90px;height:auto;max-height:32px;object-fit:contain}
+.conference-link .asli-mark{width:72px;height:72px;max-height:none}.conference-meta{display:flex;flex-direction:column;align-items:center;gap:5px}
 @media(min-width:761px) and (max-width:1100px){nav a{padding-inline:18px}}
-@media(max-width:760px){.masthead{flex-wrap:nowrap;gap:16px}.brand{width:240px;max-width:calc(100% - 110px)}.conference-link{flex-direction:column;gap:4px;padding:4px 0 4px 12px;font-size:.875rem}.conference-link img{width:74px}}
+@media(max-width:760px){.masthead{flex-wrap:nowrap;gap:16px}.brand{width:240px;max-width:calc(100% - 146px)}.conference-link{gap:6px;padding:4px 0 4px 8px;font-size:.875rem;flex-shrink:0}.conference-link img{width:74px}.conference-link .asli-mark{width:42px;height:42px}.conference-meta{gap:4px}}
 
 /* Keep the three spoken excerpts aligned above their timelines. */
 .user-quote{min-height:3.4em}
