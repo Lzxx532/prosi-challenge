@@ -36,6 +36,19 @@ for member in team:
     assert all(affiliation in text for affiliation in member['affiliations'])
     if member['photo']:
         assert (DIST/member['photo']).is_file()
+committee=json.loads((ROOT/'content.json').read_text())['scientific_committee']
+assert 'scientific-committee' in p.ids and '#scientific-committee' in p.links
+assert len(committee['members'])==9
+section=text.split('<section id="scientific-committee"',1)[1].split('</section>',1)[0]
+assert text.index('id="organising-team"')<text.index('id="scientific-committee"')<text.index('id="participate"')
+assert section.count('class="committee-member"')==len(committee['members'])
+assert committee['description'] in section
+positions=[]
+for member in committee['members']:
+    positions.append(section.index(member['name']))
+    assert member['role'] in section
+    assert all(affiliation in section for affiliation in member['affiliations'])
+assert positions==sorted(positions), 'Scientific committee order differs from the supplied list'
 assert 'Proposed research challenge' not in text
 assert '/home/' not in text and '/home/' not in (DIST/'examples.json').read_text()
 for name in ['Required Backchannel Accuracy','Proactive Support Overall Accuracy','Intervention F1','Always-silent','Pause-threshold','Context-aware','To be announced']:
@@ -53,4 +66,4 @@ for x in cases:
         assert 0<=x['window']['start']<x['window']['end']<duration
         assert x['seek']<x['window']['start']
 assert 'bc-demo.wav' not in text
-print(f'PASS: links, assets, task metrics, recordings, backchannel window, and {len(team)} organising team members.')
+print(f'PASS: links, assets, task metrics, recordings, backchannel window, {len(team)} organising team members and {len(committee["members"])} scientific committee members.')

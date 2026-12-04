@@ -162,5 +162,74 @@
       "photo": "assets/team/zexian-liu.jpg",
       "profile": null
     }
-  ]
+  ],
+  "scientific_committee": {
+    "description": "The following members will review challenge papers, with assignments based on expertise and subject to conflict-of-interest policies.",
+    "members": [
+      {
+        "name": "Rui Liu",
+        "role": "Professor",
+        "affiliations": [
+          "Inner Mongolia University, China"
+        ]
+      },
+      {
+        "name": "Xie Chen",
+        "role": "Associate Professor",
+        "affiliations": [
+          "Shanghai Jiao Tong University, China"
+        ]
+      },
+      {
+        "name": "Kai Yu",
+        "role": "Professor",
+        "affiliations": [
+          "Shanghai Jiao Tong University, China"
+        ]
+      },
+      {
+        "name": "Dong Yu",
+        "role": "ACM/IEEE/ISCA Fellow",
+        "affiliations": [
+          "Transsion, USA"
+        ]
+      },
+      {
+        "name": "Eng-Siong Chng",
+        "role": "Professor",
+        "affiliations": [
+          "Nanyang Technological University, Singapore"
+        ]
+      },
+      {
+        "name": "Zhenghua Tan",
+        "role": "Professor",
+        "affiliations": [
+          "Aalborg University, Denmark"
+        ]
+      },
+      {
+        "name": "Longyue Wang",
+        "role": "Research Director",
+        "affiliations": [
+          "Alibaba, China"
+        ]
+      },
+      {
+        "name": "Erfan Loweimi",
+        "role": "Senior ML Engineer",
+        "affiliations": [
+          "Cisco",
+          "University of Edinburgh, UK"
+        ]
+      },
+      {
+        "name": "Rohan Das Kummer",
+        "role": "Researcher",
+        "affiliations": [
+          "Singapore"
+        ]
+      }
+    ]
+  }
 }

@@ -51,3 +51,7 @@ Member names, titles, affiliations and emails follow the supplied organiser list
 ## Affiliation order
 
 The multi-institution affiliation review is recorded in `affiliation-sources.json`. Haizhou Li and Zhengjun Yue follow explicitly ordered biography paragraphs. For the other members, the record distinguishes personal-profile evidence from institutional announcements and author affiliations; it does not treat employment chronology as a preferred affiliation order. Only the supplied institutions are displayed.
+
+## Scientific committee
+
+The Scientific Committee section follows the Organising Team and has its own navigation link. Its nine members, titles, affiliations, order and paper-review description follow the supplied committee list. Edit `scientific_committee` in `content.json` to update it. The section uses a responsive text grid without photographs or contact details.
