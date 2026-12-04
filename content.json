@@ -58,109 +58,122 @@
   "organising_team": [
     {
       "name": "Haizhou Li",
-      "role": "Professor",
+      "role": "Advisor · Professor",
       "affiliations": [
-        "The Chinese University of Hong Kong, Shenzhen",
-        "Shenzhen Loop Area Institute"
+        "Shenzhen Loop Area Institute, China",
+        "The Chinese University of Hong Kong, Shenzhen, China"
       ],
       "email": "haizhouli@slai.edu.cn",
       "photo": "assets/team/haizhou-li.jpg",
-      "profile": "https://www.slai.edu.cn/en/teacher/139"
+      "profile": "https://www.slai.edu.cn/en/teacher/139",
+      "research": "Speech and language processing, brain-inspired computing, and multimodal large language models.",
+      "honors": "IEEE Fellow and ISCA Fellow"
     },
     {
       "name": "Min Zhang",
-      "role": "Professor",
+      "role": "Advisor · Professor",
       "affiliations": [
-        "Harbin Institute of Technology, Shenzhen",
-        "Shenzhen Loop Area Institute"
+        "Harbin Institute of Technology, Shenzhen, China",
+        "Shenzhen Loop Area Institute, China"
       ],
       "email": "zhangmin2021@hit.edu.cn",
       "photo": "assets/team/min-zhang.png",
-      "profile": "https://zhangmin-nlp-ai.github.io/"
+      "profile": "https://zhangmin-nlp-ai.github.io/",
+      "research": "Natural language processing and large language models.",
+      "honors": "ACL Fellow and AAIA Fellow"
     },
     {
       "name": "Thomas Hain",
-      "role": "Professor",
+      "role": "Advisor · Professor",
       "affiliations": [
         "The University of Sheffield, UK"
       ],
       "email": "t.hain@sheffield.ac.uk",
       "photo": "assets/team/thomas-hain.jpg",
-      "profile": "https://sheffield.ac.uk/cs/people/academic/thomas-hain"
+      "profile": "https://sheffield.ac.uk/cs/people/academic/thomas-hain",
+      "research": "Speech and audio technology and machine learning.",
+      "honors": "ISCA Fellow"
     },
     {
       "name": "Baotian Hu",
       "role": "Professor",
       "affiliations": [
-        "Harbin Institute of Technology, Shenzhen",
-        "Shenzhen Loop Area Institute"
+        "Harbin Institute of Technology, Shenzhen, China",
+        "Shenzhen Loop Area Institute, China"
       ],
       "email": "baotianhu@slai.edu.cn",
       "photo": "assets/team/baotian-hu.png",
-      "profile": "https://homepage.hit.edu.cn/hubaotian"
+      "profile": "https://homepage.hit.edu.cn/hubaotian",
+      "research": "Large language models, multimodal models, intelligent agents, and full-duplex speech models."
     },
     {
       "name": "Zhengjun Yue",
       "role": "Assistant Professor",
       "affiliations": [
-        "Shenzhen Loop Area Institute",
-        "The Chinese University of Hong Kong, Shenzhen"
+        "Shenzhen Loop Area Institute, China",
+        "The Chinese University of Hong Kong, Shenzhen, China"
       ],
       "email": "zhengjunyue@slai.edu.cn",
       "photo": "assets/team/zhengjun-yue.jpg",
-      "profile": "https://zhengjunyue.github.io/"
+      "profile": "https://zhengjunyue.github.io/",
+      "research": "Inclusive speech technology, speech generation, and assistive interaction."
     },
     {
       "name": "Yunxin Li",
       "role": "Associate Professor",
       "affiliations": [
-        "Harbin Institute of Technology, Shenzhen",
-        "Shenzhen Loop Area Institute"
+        "Harbin Institute of Technology, Shenzhen, China",
+        "Shenzhen Loop Area Institute, China"
       ],
       "email": "liyx@hit.edu.cn",
       "photo": "assets/team/yunxin-li.png",
-      "profile": "https://yunxinli.github.io/"
+      "profile": "https://yunxinli.github.io/",
+      "research": "Omnimodal large models and intelligent agents."
     },
     {
-      "name": "Zhenyu Liu",
-      "role": "Ph.D. student",
+      "email": "aseschng@ntu.edu.sg",
+      "photo": "assets/team/eng-siong-chng.jpg",
+      "profile": "https://aseschng.github.io/intro1.html",
+      "name": "Eng Siong Chng",
+      "role": "Professor",
       "affiliations": [
-        "Harbin Institute of Technology, Shenzhen",
-        "Shenzhen Loop Area Institute"
+        "Nanyang Technological University, Singapore"
       ],
-      "email": "liuzhenyuhit@gmail.com",
-      "photo": "assets/team/zhenyu-liu.jpg",
-      "profile": null
+      "research": "Speech and language processing and large language models."
+    },
+    {
+      "email": "nigel@utep.edu",
+      "photo": null,
+      "profile": "https://www.cs.utep.edu/nigel/",
+      "name": "Nigel Ward",
+      "role": "Professor",
+      "affiliations": [
+        "The University of Texas at El Paso, USA"
+      ],
+      "research": "Prosody, spoken dialogue, and real-time spoken interaction.",
+      "honors": "Former Chair of the Speech Prosody SIG"
     },
     {
       "name": "Bo Chen",
       "role": "",
       "affiliations": [
-        "Central Media Technology Institute, Huawei"
+        "Central Media Technology Institute, Huawei, China"
       ],
       "email": "chenbo218@huawei.com",
       "photo": null,
-      "profile": null
+      "profile": null,
+      "research": "Audio and speech processing and full-duplex speech models."
     },
     {
       "name": "Tianxiang Cao",
       "role": "",
       "affiliations": [
-        "Central Media Technology Institute, Huawei"
+        "Central Media Technology Institute, Huawei, China"
       ],
       "email": "caotianxiang@huawei.com",
       "photo": null,
-      "profile": null
-    },
-    {
-      "name": "Zexian Liu",
-      "role": "Master’s student",
-      "affiliations": [
-        "Harbin Institute of Technology, Shenzhen"
-      ],
-      "email": "liuliuzexian0@gmail.com",
-      "photo": "assets/team/zexian-liu.jpg",
-      "profile": null
+      "profile": null,
+      "research": "Audio and speech processing and full-duplex speech models."
     }
   ],
   "scientific_committee": {

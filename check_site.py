@@ -32,11 +32,14 @@ assert len(team)==10 and 'organising-team' in p.ids
 team_section=text.split('<section id="organising-team"',1)[1].split('</section>',1)[0]
 assert team_section.count('class="team-member"')==len(team)
 for member in team:
-    assert member['name'] in text
-    assert f'mailto:{member["email"]}' in text
-    assert all(affiliation in text for affiliation in member['affiliations'])
+    assert member['name'] in team_section
+    assert f'mailto:{member["email"]}' in team_section
+    assert all(affiliation in team_section for affiliation in member['affiliations'])
     if member['photo']:
         assert (DIST/member['photo']).is_file()
+assert 'Zhenyu Liu' not in team_section and 'Zexian Liu' not in team_section
+assert team_section.count('Advisor · Professor')==3
+assert [team_section.index(member['name']) for member in team]==sorted(team_section.index(member['name']) for member in team)
 committee=json.loads((ROOT/'content.json').read_text())['scientific_committee']
 assert 'scientific-committee' in p.ids and '#scientific-committee' in p.links
 assert len(committee['members'])==9

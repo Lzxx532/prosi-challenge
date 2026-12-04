@@ -13,7 +13,7 @@ The final header link, Data Download, leads to the Dataset resource. Set that re
 
 Run `python build.py` then `python check_site.py`. Serve locally with `python preview.py`.
 
-The Organising Team section lists ten members, with Thomas Hain after Min Zhang and before Baotian Hu, with names, affiliations and email links. Zhenyu Liu appears immediately before Bo Chen and Tianxiang Cao from Central Media Technology Institute, Huawei, followed by Zexian Liu; their cards use initials without photographs. The other eight portraits are stored in `dist/assets/team/`. Zhenyu Liu and Zexian Liu use the supplied photographs. Update `organising_team` in `content.json` to change a portrait or profile. Data sizes and release milestones are identified as planned. The challenge title follows the website brief; the task definitions and metrics follow ASLI_challenge.pdf. Stories use descriptive titles, and tasks use their full names without level codes.
+The Organising Team follows the latest supplied ten-person list: Haizhou Li, Min Zhang, Thomas Hain, Baotian Hu, Zhengjun Yue, Yunxin Li, Eng Siong Chng, Nigel Ward, Bo Chen and Tianxiang Cao. The first three are marked as advisors. Cards display titles, affiliations in the supplied order, distinctions, research interests and email links. Update `organising_team` in `content.json` to change a profile. The Scientific Committee remains a separate list.
 
 ## GitHub Pages
 
@@ -46,11 +46,11 @@ Chinese transcripts use a local Noto Sans SC subset; its license is included in 
 
 ## Organising team portraits
 
-Member names, titles, affiliations and emails follow the supplied organiser list. Portraits come from the corresponding institutional or personal profile, or were supplied directly for Zhenyu Liu and Zexian Liu. Provenance is recorded in `dist/assets/team/sources.json`. Portraits are separate from the website source-code license. Missing photos remain initials until supplied.
+Member names, titles, affiliations, distinctions and research interests follow the latest supplied organiser list. Portraits come from the corresponding institutional or personal profile. Existing email contacts are retained; new contacts are taken from the members’ profiles. Provenance is recorded in `dist/assets/team/sources.json`. Portraits are separate from the website source-code license. Missing photos remain initials until supplied.
 
 ## Affiliation order
 
-The multi-institution affiliation review is recorded in `affiliation-sources.json`. Haizhou Li and Zhengjun Yue follow explicitly ordered biography paragraphs. For the other members, the record distinguishes personal-profile evidence from institutional announcements and author affiliations; it does not treat employment chronology as a preferred affiliation order. Only the supplied institutions are displayed.
+The Organising Team uses the institution order in the latest list supplied on December 4, 2026. `affiliation-sources.json` retains the earlier profile review as historical reference; the current supplied list takes precedence.
 
 ## Scientific committee
 

@@ -110,8 +110,10 @@ def member_card(member):
     heading=f'<a href="{e(member["profile"])}">{name}</a>' if member['profile'] else name
     role=f'<p class="team-role">{e(member["role"])}</p>' if member['role'] else ''
     affiliations=''.join(f'<span>{e(affiliation)}</span>' for affiliation in member['affiliations'])
+    honors=f'<p class="team-honors">{e(member["honors"])}</p>' if member.get('honors') else ''
+    research=f'<p class="team-research"><span>Research:</span> {e(member["research"])}</p>' if member.get('research') else ''
     contact=f'<a class="team-email" href="mailto:{e(member["email"])}" aria-label="Email {name}">Email</a>' if member.get('email') else ''
-    return f'<li class="team-member">{portrait}<h3>{heading}</h3>{role}<p class="team-affiliations">{affiliations}</p>{contact}</li>'
+    return f'<li class="team-member">{portrait}<h3>{heading}</h3>{role}<p class="team-affiliations">{affiliations}</p>{honors}{research}{contact}</li>'
 team=f'<section id="organising-team" class="section organising-team"><div class="container"><div class="section-heading"><p class="eyebrow">The people behind ProSI</p><h2>Organising Team</h2></div><ul class="team-grid">{"".join(member_card(member) for member in c["organising_team"])}</ul></div></section>'
 committee=c['scientific_committee']
 scientific_committee=f'<section id="scientific-committee" class="section scientific-committee"><div class="container"><div class="section-heading"><h2>Scientific Committee</h2><p>{e(committee["description"])}</p></div><ul class="team-grid">{"".join(member_card(member) for member in committee["members"])}</ul></div></section>'
