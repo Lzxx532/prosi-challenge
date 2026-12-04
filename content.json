@@ -79,14 +79,14 @@
       "profile": "https://zhangmin-nlp-ai.github.io/"
     },
     {
-      "name": "Zheng-Hua Tan",
+      "name": "Thomas Hain",
       "role": "Professor",
       "affiliations": [
-        "Aalborg University, Denmark"
+        "The University of Sheffield, UK"
       ],
-      "email": "zt@es.aau.dk",
-      "photo": "assets/team/zheng-hua-tan.jpg",
-      "profile": "https://zhenghuatan.es.aau.dk/"
+      "email": "t.hain@sheffield.ac.uk",
+      "photo": "assets/team/thomas-hain.jpg",
+      "profile": "https://sheffield.ac.uk/cs/people/academic/thomas-hain"
     },
     {
       "name": "Baotian Hu",
