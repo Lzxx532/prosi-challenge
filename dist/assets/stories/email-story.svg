@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description"><title id="title">Checking an account message</title><desc id="description">An email and password field represent an account-security decision. A warning marks the system’s intervention.</desc><style>
+.frame{fill:#fff;stroke:#c7d4df;stroke-width:2}.ink{fill:none;stroke:#002855;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.accent{fill:none;stroke:#007e83;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.label{font:500 32px Arial,sans-serif;fill:#002855}
+</style>
+<rect width="640" height="360" fill="#f6f9fc"/>
+<rect class="frame" x="36" y="54" width="258" height="218" rx="7"/>
+<rect x="420" y="90" width="182" height="146" rx="7" fill="#fff" stroke="#007e83" stroke-width="2"/>
+<path class="ink" d="M294 124H410"/><path d="m407 118 13 6-13 6" fill="#002855"/>
+<path class="accent" d="M420 202H304"/><path d="m307 196-13 6 13 6" fill="#007e83"/>
+<g stroke="#007e83" stroke-width="6" stroke-linecap="round"><path d="M475 151v24M493 137v52M511 123v80M529 137v52M547 151v24"/></g>
+<text class="label" x="165" y="324" text-anchor="middle">User</text>
+<text class="label" x="511" y="324" text-anchor="middle">System</text>
+<path d="M36 97h258" fill="none" stroke="#c7d4df" stroke-width="2"/><g fill="#a5b7c8"><circle cx="57" cy="76" r="4"/><circle cx="73" cy="76" r="4"/><circle cx="89" cy="76" r="4"/></g><g class="ink"><rect x="95" y="122" width="115" height="65" rx="3"/><path d="m95 126 57 39 58-39"/><rect x="69" y="215" width="174" height="30" rx="3"/></g><g fill="#002855"><circle cx="88" cy="230" r="3"/><circle cx="102" cy="230" r="3"/><circle cx="116" cy="230" r="3"/><circle cx="130" cy="230" r="3"/><circle cx="144" cy="230" r="3"/><circle cx="158" cy="230" r="3"/></g><path d="m241 160 29 48h-58Z" fill="#e4f2f1" stroke="#007e83" stroke-width="2.5" stroke-linejoin="round"/><path class="accent" d="M241 177v13"/><circle cx="241" cy="199" r="2" fill="#007e83"/></svg>

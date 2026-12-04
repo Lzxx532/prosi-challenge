@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description"><title id="title">Rehearsing a talk</title><desc id="description">A page with a gap in a sentence represents a word the user is searching for during rehearsal. The system offers a short prompt.</desc><style>
+.frame{fill:#fff;stroke:#c7d4df;stroke-width:2}.ink{fill:none;stroke:#002855;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.accent{fill:none;stroke:#007e83;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.label{font:500 32px Arial,sans-serif;fill:#002855}
+</style>
+<rect width="640" height="360" fill="#f6f9fc"/>
+<rect class="frame" x="36" y="54" width="258" height="218" rx="7"/>
+<rect x="420" y="90" width="182" height="146" rx="7" fill="#fff" stroke="#007e83" stroke-width="2"/>
+<path class="ink" d="M294 124H410"/><path d="m407 118 13 6-13 6" fill="#002855"/>
+<path class="accent" d="M420 202H304"/><path d="m307 196-13 6 13 6" fill="#007e83"/>
+<g stroke="#007e83" stroke-width="6" stroke-linecap="round"><path d="M475 151v24M493 137v52M511 123v80M529 137v52M547 151v24"/></g>
+<text class="label" x="165" y="324" text-anchor="middle">User</text>
+<text class="label" x="511" y="324" text-anchor="middle">System</text>
+<path class="ink" d="M84 80h135l25 25v143H84Z"/><path class="ink" d="M219 80v25h25M107 115h87M107 145h110M107 177h43M107 215h110"/><rect x="163" y="164" width="54" height="25" rx="2" fill="#e4f2f1" stroke="#007e83" stroke-width="2" stroke-dasharray="5 5"/><path class="accent" d="M180 177h20"/></svg>

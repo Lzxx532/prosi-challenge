@@ -6,7 +6,7 @@ Independent English challenge website for Proactive Speech Interaction. Static H
 
 - `content.json`: headline, conference text, schedule, resource links, and the organising team. Set a resource's `url` to enable its link; `null` displays “To be announced”.
 - `build.py`: page structure and concise task definitions.
-- `dist/examples.json`: three audio examples with Chinese transcripts, English translations and context. The `overview` fields describe the illustrated stories above them.
+- `dist/examples.json`: three audio examples with Chinese transcripts, English translations and context. The `overview` fields describe the scenario diagrams above them.
 - `dist/styles.css`, `dist/app.js`: appearance and interactions.
 
 The final header link, Data Download, leads to the Dataset resource. Set that resource’s `url` in `content.json` to enable the Download dataset button; until then it remains disabled.
@@ -35,9 +35,9 @@ The website includes a newly synthesized birthday example and two original bench
 - The support recording is V2 sample 1048, choosing between two games. The intervention recording is V2 sample 7, about to drive after drinking. These are separate benchmark examples of the behaviors introduced in the overview.
 - English transcripts are editorial translations of the recorded Chinese. Example system responses are illustrative, not scored model outputs.
 
-## Story illustrations
+## Scenario diagrams
 
-The overview illustrations in `dist/assets/stories/` were generated with the built-in image_gen tool for this website. `illustration-prompts.json` records the final prompts, including the birthday edit saved as `birthday-story.png`. Each story has a schematic user/system timeline on a shared clock, showing when the system speaks and how the user continues. These are timing illustrations rather than measured audio traces.
+The overview uses three editable SVG scenario diagrams in `dist/assets/stories/`, with navy and teal line work and consistent user/system endpoints. A cake, rehearsal notes and an account message distinguish the settings. The separate speech timelines show when the system speaks and how the user continues; they are schematic rather than measured audio traces. Earlier generated artwork is no longer used on the page.
 
 The masthead uses the supplied horizontal ProSI logo, `dist/assets/ProSI.png`, at responsive sizes. The original vector mark, `dist/assets/prosi-mark.svg`, remains the browser icon. The conference remains a separate link with the ASLI and IEEE logos; there is no conference title strip.
 IEEE logo asset source: https://2027.ieeeasli.org/wp-content/uploads/sites/9/2025/04/ie3_logo.png (downloaded unchanged from the conference website).

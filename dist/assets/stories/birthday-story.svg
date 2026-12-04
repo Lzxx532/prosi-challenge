@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description"><title id="title">Sharing a birthday story</title><desc id="description">A birthday cake represents the user’s personal story. Navy and teal paths connect the user and the listening system.</desc><style>
+.frame{fill:#fff;stroke:#c7d4df;stroke-width:2}.ink{fill:none;stroke:#002855;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.accent{fill:none;stroke:#007e83;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.label{font:500 32px Arial,sans-serif;fill:#002855}
+</style>
+<rect width="640" height="360" fill="#f6f9fc"/>
+<rect class="frame" x="36" y="54" width="258" height="218" rx="7"/>
+<rect x="420" y="90" width="182" height="146" rx="7" fill="#fff" stroke="#007e83" stroke-width="2"/>
+<path class="ink" d="M294 124H410"/><path d="m407 118 13 6-13 6" fill="#002855"/>
+<path class="accent" d="M420 202H304"/><path d="m307 196-13 6 13 6" fill="#007e83"/>
+<g stroke="#007e83" stroke-width="6" stroke-linecap="round"><path d="M475 151v24M493 137v52M511 123v80M529 137v52M547 151v24"/></g>
+<text class="label" x="165" y="324" text-anchor="middle">User</text>
+<text class="label" x="511" y="324" text-anchor="middle">System</text>
+<g class="ink"><rect x="86" y="166" width="158" height="61" rx="5"/><path d="M86 185q13 16 26 0t26 0 26 0 26 0 26 0 28 0M78 236h174M120 146v20M165 146v20M210 146v20"/></g><g fill="#007e83"><path d="M120 119c-12 13-12 21 0 21s12-8 0-21Z"/><path d="M165 119c-12 13-12 21 0 21s12-8 0-21Z"/><path d="M210 119c-12 13-12 21 0 21s12-8 0-21Z"/></g></svg>

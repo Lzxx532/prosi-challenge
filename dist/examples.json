@@ -21,8 +21,8 @@
       "quote": "They even got my favorite cake from when I was a kid. I can’t believe they remembered.",
       "summary": "Friends remembered the user’s favorite cake. The system responds warmly, and the story continues.",
       "response": "Aw, that’s so sweet.",
-      "image_alt": "A woman tells an interactive system about friends surprising her with a birthday cake.",
-      "image": "assets/stories/birthday-story.png"
+      "image_alt": "A birthday cake represents the user’s personal story. Navy and teal paths connect the user and the listening system.",
+      "image": "assets/stories/birthday-story.svg"
     },
     "seek": 8.94,
     "audio_label": "Synthesized example"
@@ -47,9 +47,10 @@
     "overview": {
       "quote": "But we kept going, despite all the… um… the…",
       "summary": "The user asked for help with words during rehearsal. The system offers one, and they pick up the sentence.",
-      "image_alt": "A learner searches for a word while practicing a talk with an interactive system.",
+      "image_alt": "A page with a gap in a sentence represents a word the user is searching for during rehearsal. The system offers a short prompt.",
       "title": "Rehearsing a talk",
-      "response": "Setbacks?"
+      "response": "Setbacks?",
+      "image": "assets/stories/rehearsal-story.svg"
     },
     "audio_label": "Benchmark recording"
   },
@@ -73,9 +74,10 @@
     "overview": {
       "quote": "I’ll just type my password in and—",
       "summary": "The user is about to enter a password on an unfamiliar page. The system interrupts so they can check with IT first.",
-      "image_alt": "An office worker stops before entering a password when an interactive system warns them.",
+      "image_alt": "An email and password field represent an account-security decision. A warning marks the system’s intervention.",
       "title": "A suspicious email at work",
-      "response": "Wait—check with IT before you enter your password."
+      "response": "Wait—check with IT before you enter your password.",
+      "image": "assets/stories/email-story.svg"
     },
     "audio_label": "Benchmark recording"
   }
