@@ -180,22 +180,22 @@
     "description": "The following members will review challenge papers, with assignments based on expertise and subject to conflict-of-interest policies.",
     "members": [
       {
-        "name": "Rui Liu",
-        "role": "Professor",
+        "name": "Dong Yu",
+        "role": "ACM/IEEE/ISCA Fellow",
         "affiliations": [
-          "Inner Mongolia University, China"
+          "Transsion, USA"
         ],
-        "photo": "assets/team/rui-liu.jpg",
-        "profile": "https://ttslr.github.io/index_ruiliu.html"
+        "photo": "assets/team/dong-yu.jpg",
+        "profile": "https://dongyu888.github.io/"
       },
       {
-        "name": "Xie Chen",
-        "role": "Associate Professor",
+        "name": "Zhenghua Tan",
+        "role": "Professor",
         "affiliations": [
-          "Shanghai Jiao Tong University, China"
+          "Aalborg University, Denmark"
         ],
-        "photo": "assets/team/xie-chen.jpg",
-        "profile": "https://chenxie95.github.io/zh"
+        "photo": "assets/team/zheng-hua-tan.jpg",
+        "profile": "https://zhenghuatan.es.aau.dk/"
       },
       {
         "name": "Kai Yu",
@@ -207,31 +207,31 @@
         "profile": "https://x-lance.sjtu.edu.cn/~kaiyu/"
       },
       {
-        "name": "Dong Yu",
-        "role": "ACM/IEEE/ISCA Fellow",
+        "name": "Xie Chen",
+        "role": "Associate Professor",
         "affiliations": [
-          "Transsion, USA"
+          "Shanghai Jiao Tong University, China"
         ],
-        "photo": "assets/team/dong-yu.jpg",
-        "profile": "https://dongyu888.github.io/"
+        "photo": "assets/team/xie-chen.jpg",
+        "profile": "https://chenxie95.github.io/zh"
       },
       {
-        "name": "Eng-Siong Chng",
+        "name": "Rui Liu",
         "role": "Professor",
         "affiliations": [
-          "Nanyang Technological University, Singapore"
+          "Inner Mongolia University, China"
         ],
-        "photo": "assets/team/eng-siong-chng.jpg",
-        "profile": "https://aseschng.github.io/intro1.html"
+        "photo": "assets/team/rui-liu.jpg",
+        "profile": "https://ttslr.github.io/index_ruiliu.html"
       },
       {
-        "name": "Zhenghua Tan",
-        "role": "Professor",
+        "name": "Shammur Absar Chowdhury",
+        "role": "Scientist",
         "affiliations": [
-          "Aalborg University, Denmark"
+          "Qatar Computing Research Institute, Qatar"
         ],
-        "photo": "assets/team/zheng-hua-tan.jpg",
-        "profile": "https://zhenghuatan.es.aau.dk/"
+        "photo": "assets/team/shammur-absar-chowdhury.jpg",
+        "profile": "https://www.shammur.one/"
       },
       {
         "name": "Longyue Wang",
@@ -246,8 +246,7 @@
         "name": "Erfan Loweimi",
         "role": "Senior ML Engineer",
         "affiliations": [
-          "Cisco",
-          "University of Edinburgh, UK"
+          "Cisco, UK"
         ],
         "photo": "assets/team/erfan-loweimi.jpg",
         "profile": "https://www.research.ed.ac.uk/en/persons/erfan-loweimi/"
@@ -260,6 +259,15 @@
         ],
         "photo": "assets/team/rohan-kumar-das.jpg",
         "profile": "https://sites.google.com/view/rohankumardas/home"
+      },
+      {
+        "name": "Shekhar Nayak",
+        "role": "Assistant Professor",
+        "affiliations": [
+          "University of Groningen, Netherlands"
+        ],
+        "photo": "assets/team/shekhar-nayak.jpg",
+        "profile": "https://www.rug.nl/staff/s.nayak/?lang=en"
       }
     ]
   }

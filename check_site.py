@@ -42,7 +42,7 @@ assert team_section.count('Advisor · Professor')==3
 assert [team_section.index(member['name']) for member in team]==sorted(team_section.index(member['name']) for member in team)
 committee=json.loads((ROOT/'content.json').read_text())['scientific_committee']
 assert 'scientific-committee' in p.ids and '#scientific-committee' in p.links
-assert len(committee['members'])==9
+assert len(committee['members'])==10
 section=text.split('<section id="scientific-committee"',1)[1].split('</section>',1)[0]
 assert text.index('id="organising-team"')<text.index('id="scientific-committee"')<text.index('id="participate"')
 assert section.count('class="team-member"')==len(committee['members'])

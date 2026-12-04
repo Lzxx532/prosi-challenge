@@ -106,5 +106,17 @@
     "file": "nigel-ward.jpg",
     "profile_url": "https://www.cs.utep.edu/nigel/",
     "image_url": "https://www.cs.utep.edu/nigel/jan2026-nw-217-273.jpg"
+  },
+  {
+    "name": "Shammur Absar Chowdhury",
+    "file": "shammur-absar-chowdhury.jpg",
+    "profile_url": "https://www.shammur.one/",
+    "image_url": "https://www.shammur.one/assets/img/Shammur_Chowdury_1.jpg"
+  },
+  {
+    "name": "Shekhar Nayak",
+    "file": "shekhar-nayak.jpg",
+    "profile_url": "https://www.rug.nl/staff/s.nayak/?lang=en",
+    "image_url": "https://www.rug.nl/staff/s.nayak/shekhar-nayak.jpg"
   }
 ]
