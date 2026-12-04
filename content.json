@@ -122,6 +122,17 @@
       "profile": "https://yunxinli.github.io/"
     },
     {
+      "name": "Zhenyu Liu",
+      "role": "Ph.D. student",
+      "affiliations": [
+        "Harbin Institute of Technology, Shenzhen",
+        "Shenzhen Loop Area Institute"
+      ],
+      "email": "liuzhenyuhit@gmail.com",
+      "photo": "assets/team/zhenyu-liu.jpg",
+      "profile": null
+    },
+    {
       "name": "Bo Chen",
       "role": "",
       "affiliations": [
@@ -139,17 +150,6 @@
       ],
       "email": "caotianxiang@huawei.com",
       "photo": null,
-      "profile": null
-    },
-    {
-      "name": "Zhenyu Liu",
-      "role": "Ph.D. student",
-      "affiliations": [
-        "Harbin Institute of Technology, Shenzhen",
-        "Shenzhen Loop Area Institute"
-      ],
-      "email": "liuzhenyuhit@gmail.com",
-      "photo": "assets/team/zhenyu-liu.jpg",
       "profile": null
     },
     {
