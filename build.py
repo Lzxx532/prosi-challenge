@@ -102,8 +102,7 @@ for r in c['resources']:
         link=(f'<a class="small-button download-link" href="{e(r["url"])}">Download dataset</a>' if r['url'] else
               '<button class="small-button download-link" type="button" disabled>Download dataset</button><span class="unreleased">To be announced</span>')
     resources+=f'<article class="resource"{anchor}><h3>{e(r["name"])}</h3><p>{e(r["description"])}</p>{link}</article>'
-team_cards=[]
-for member in c['organising_team']:
+def member_card(member):
     name=e(member['name'])
     initials=''.join(part[0] for part in member['name'].split())
     portrait=(f'<img class="team-portrait" src="{e(member["photo"])}" alt="Portrait of {name}" width="152" height="152" loading="lazy" decoding="async">'
@@ -111,14 +110,11 @@ for member in c['organising_team']:
     heading=f'<a href="{e(member["profile"])}">{name}</a>' if member['profile'] else name
     role=f'<p class="team-role">{e(member["role"])}</p>' if member['role'] else ''
     affiliations=''.join(f'<span>{e(affiliation)}</span>' for affiliation in member['affiliations'])
-    team_cards.append(f'<li class="team-member">{portrait}<h3>{heading}</h3>{role}<p class="team-affiliations">{affiliations}</p><a class="team-email" href="mailto:{e(member["email"])}" aria-label="Email {name}">Email</a></li>')
-team=f'<section id="organising-team" class="section organising-team"><div class="container"><div class="section-heading"><p class="eyebrow">The people behind ProSI</p><h2>Organising Team</h2></div><ul class="team-grid">{"".join(team_cards)}</ul></div></section>'
+    contact=f'<a class="team-email" href="mailto:{e(member["email"])}" aria-label="Email {name}">Email</a>' if member.get('email') else ''
+    return f'<li class="team-member">{portrait}<h3>{heading}</h3>{role}<p class="team-affiliations">{affiliations}</p>{contact}</li>'
+team=f'<section id="organising-team" class="section organising-team"><div class="container"><div class="section-heading"><p class="eyebrow">The people behind ProSI</p><h2>Organising Team</h2></div><ul class="team-grid">{"".join(member_card(member) for member in c["organising_team"])}</ul></div></section>'
 committee=c['scientific_committee']
-committee_cards=[]
-for member in committee['members']:
-    affiliations=''.join(f'<span>{e(affiliation)}</span>' for affiliation in member['affiliations'])
-    committee_cards.append(f'<li class="committee-member"><h3>{e(member["name"])}</h3><p class="team-role">{e(member["role"])}</p><p class="team-affiliations">{affiliations}</p></li>')
-scientific_committee=f'<section id="scientific-committee" class="section soft"><div class="container"><div class="section-heading"><h2>Scientific Committee</h2><p>{e(committee["description"])}</p></div><ul class="committee-grid">{"".join(committee_cards)}</ul></div></section>'
+scientific_committee=f'<section id="scientific-committee" class="section scientific-committee"><div class="container"><div class="section-heading"><h2>Scientific Committee</h2><p>{e(committee["description"])}</p></div><ul class="team-grid">{"".join(member_card(member) for member in committee["members"])}</ul></div></section>'
 s=f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#002855"><meta name="description" content="ProSI evaluates whether, when, and how streaming interactive systems should speak up. Explore the Proactive Speech Interaction Challenge: tasks, example conversations, evaluation, and participation."><meta property="og:title" content="{e(c['title'])}"><meta property="og:description" content="{e(c['headline'])}"><meta property="og:type" content="website"><title>{e(c['title'])}</title><link rel="icon" href="assets/prosi-mark.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head>
 <body><a class="skip-link" href="#main">Skip to content</a>

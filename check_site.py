@@ -29,7 +29,8 @@ assert all('autoplay' not in a for a in p.audio)
 assert not re.search(r'\bL[123]\b', ' '.join(p.text)), 'Use task names and story titles on the page'
 team=json.loads((ROOT/'content.json').read_text())['organising_team']
 assert len(team)==10 and 'organising-team' in p.ids
-assert text.count('class="team-member"')==len(team)
+team_section=text.split('<section id="organising-team"',1)[1].split('</section>',1)[0]
+assert team_section.count('class="team-member"')==len(team)
 for member in team:
     assert member['name'] in text
     assert f'mailto:{member["email"]}' in text
@@ -41,13 +42,16 @@ assert 'scientific-committee' in p.ids and '#scientific-committee' in p.links
 assert len(committee['members'])==9
 section=text.split('<section id="scientific-committee"',1)[1].split('</section>',1)[0]
 assert text.index('id="organising-team"')<text.index('id="scientific-committee"')<text.index('id="participate"')
-assert section.count('class="committee-member"')==len(committee['members'])
+assert section.count('class="team-member"')==len(committee['members'])
+assert section.count('class="team-portrait"')==len(committee['members'])
 assert committee['description'] in section
 positions=[]
 for member in committee['members']:
     positions.append(section.index(member['name']))
     assert member['role'] in section
     assert all(affiliation in section for affiliation in member['affiliations'])
+    assert (DIST/member['photo']).is_file()
+    assert f'src="{member["photo"]}"' in section
 assert positions==sorted(positions), 'Scientific committee order differs from the supplied list'
 assert 'Proposed research challenge' not in text
 assert '/home/' not in text and '/home/' not in (DIST/'examples.json').read_text()

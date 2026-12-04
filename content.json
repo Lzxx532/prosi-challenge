@@ -171,49 +171,63 @@
         "role": "Professor",
         "affiliations": [
           "Inner Mongolia University, China"
-        ]
+        ],
+        "photo": "assets/team/rui-liu.jpg",
+        "profile": "https://ttslr.github.io/index_ruiliu.html"
       },
       {
         "name": "Xie Chen",
         "role": "Associate Professor",
         "affiliations": [
           "Shanghai Jiao Tong University, China"
-        ]
+        ],
+        "photo": "assets/team/xie-chen.jpg",
+        "profile": "https://chenxie95.github.io/zh"
       },
       {
         "name": "Kai Yu",
         "role": "Professor",
         "affiliations": [
           "Shanghai Jiao Tong University, China"
-        ]
+        ],
+        "photo": "assets/team/kai-yu.jpg",
+        "profile": "https://x-lance.sjtu.edu.cn/~kaiyu/"
       },
       {
         "name": "Dong Yu",
         "role": "ACM/IEEE/ISCA Fellow",
         "affiliations": [
           "Transsion, USA"
-        ]
+        ],
+        "photo": "assets/team/dong-yu.jpg",
+        "profile": "https://dongyu888.github.io/"
       },
       {
         "name": "Eng-Siong Chng",
         "role": "Professor",
         "affiliations": [
           "Nanyang Technological University, Singapore"
-        ]
+        ],
+        "photo": "assets/team/eng-siong-chng.jpg",
+        "profile": "https://aseschng.github.io/intro1.html"
       },
       {
         "name": "Zhenghua Tan",
         "role": "Professor",
         "affiliations": [
           "Aalborg University, Denmark"
-        ]
+        ],
+        "photo": "assets/team/zheng-hua-tan.jpg",
+        "profile": "https://zhenghuatan.es.aau.dk/"
       },
       {
         "name": "Longyue Wang",
         "role": "Research Director",
         "affiliations": [
           "Alibaba, China"
-        ]
+        ],
+        "photo": "assets/team/longyue-wang.jpg",
+        "profile": "https://www.longyuewang.com/"
       },
       {
         "name": "Erfan Loweimi",
@@ -221,14 +235,18 @@
         "affiliations": [
           "Cisco",
           "University of Edinburgh, UK"
-        ]
+        ],
+        "photo": "assets/team/erfan-loweimi.jpg",
+        "profile": "https://www.research.ed.ac.uk/en/persons/erfan-loweimi/"
       },
       {
-        "name": "Rohan Das Kummer",
+        "name": "Rohan Kumar Das",
         "role": "Researcher",
         "affiliations": [
           "Singapore"
-        ]
+        ],
+        "photo": "assets/team/rohan-kumar-das.jpg",
+        "profile": "https://sites.google.com/view/rohankumardas/home"
       }
     ]
   }

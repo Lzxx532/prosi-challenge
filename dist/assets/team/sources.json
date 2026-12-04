@@ -44,5 +44,61 @@
     "name": "Zexian Liu",
     "file": "zexian-liu.jpg",
     "source": "User-provided portrait"
+  },
+  {
+    "name": "Rui Liu",
+    "file": "rui-liu.jpg",
+    "profile_url": "https://ttslr.github.io/index_ruiliu.html",
+    "image_url": "https://ttslr.github.io/assets/RuiLiu.jpg"
+  },
+  {
+    "name": "Xie Chen",
+    "file": "xie-chen.jpg",
+    "profile_url": "https://chenxie95.github.io/zh",
+    "image_url": "https://chenxie95.github.io/images/xiechen-2.jpg"
+  },
+  {
+    "name": "Kai Yu",
+    "file": "kai-yu.jpg",
+    "profile_url": "https://x-lance.sjtu.edu.cn/~kaiyu/",
+    "image_url": "https://x-lance.sjtu.edu.cn/~kaiyu/kaiyu.jpeg"
+  },
+  {
+    "name": "Dong Yu",
+    "file": "dong-yu.jpg",
+    "profile_url": "https://dongyu888.github.io/",
+    "image_url": "https://dongyu888.github.io/Dong-Yu.jpg"
+  },
+  {
+    "name": "Eng-Siong Chng",
+    "file": "eng-siong-chng.jpg",
+    "profile_url": "https://aseschng.github.io/intro1.html",
+    "image_url": "https://aseschng.github.io/images/es2_small.jpg"
+  },
+  {
+    "name": "Zhenghua Tan",
+    "file": "zheng-hua-tan.jpg",
+    "profile_url": "https://zhenghuatan.es.aau.dk/",
+    "image_url": "https://zhenghuatan.blog.aau.dk/wp-content/uploads/sites/40/2024/08/rs09-Z_Tan-1.jpg",
+    "source": "Restored unchanged from the previously verified organiser portrait in commit add7991"
+  },
+  {
+    "name": "Longyue Wang",
+    "file": "longyue-wang.jpg",
+    "profile_url": "https://www.longyuewang.com/",
+    "image_url": "https://www.longyuewang.com/images/My_Photo.JPG"
+  },
+  {
+    "name": "Erfan Loweimi",
+    "file": "erfan-loweimi.jpg",
+    "profile_url": "https://www.research.ed.ac.uk/en/persons/erfan-loweimi/",
+    "image_url": "https://www.research.ed.ac.uk/files-asset/76191074/erfan_loweimi.jpg?f=jpg&w=640"
+  },
+  {
+    "name": "Rohan Kumar Das",
+    "file": "rohan-kumar-das.jpg",
+    "profile_url": "https://sites.google.com/view/rohankumardas/home",
+    "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQfI2b47zCl2A2udacNX3uqfI5iSibynBpvHDqWyYaqqJ9uefAaLS97oc_SW1m9uiJWsGFMl-RhnT39xxcJToRPDMbTX1Lyg_ae_DNIbl9a0UJlxbesSi0tonZZLrpcufWOb7k8QnKJS3ehZKL5nQ0NRm0MS0ChuQC3GrAT09cBGEmRkNiRwmqmSF1QBXcO5jP9RTqUEiQNXXI32bUBR3qdoHhxZeVi6RqvMTEpLnkE=w1280",
+    "identity_note": "User confirmed Rohan Das Kummer should be Rohan Kumar Das."
   }
 ]

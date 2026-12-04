@@ -81,11 +81,5 @@
 
 .resource .download-link{align-self:flex-start;margin:0 0 12px;text-decoration:none}.resource .download-link:disabled{opacity:.65}
 
-/* Scientific committee: names and affiliations in the supplied order. */
-.committee-grid{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 36px}
-.committee-member{min-width:0;padding:0 0 20px;border-bottom:1px solid var(--line)}
-.committee-member h3{font-size:1.375rem;letter-spacing:-.015em;margin:0 0 8px}
-.committee-member .team-affiliations{margin-bottom:0}.committee-member .team-affiliations span{display:block}
 @media(min-width:761px){nav{flex-wrap:wrap}nav a{padding-inline:14px}}
-@media(min-width:761px) and (max-width:1000px){.committee-grid{grid-template-columns:repeat(2,minmax(0,1fr))}nav{gap:0}}
-@media(max-width:760px){.committee-grid{grid-template-columns:1fr;gap:24px;margin-top:26px}.committee-member h3{font-size:1.25rem}}
+@media(min-width:761px) and (max-width:1000px){nav{gap:0}}

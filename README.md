@@ -54,4 +54,4 @@ The multi-institution affiliation review is recorded in `affiliation-sources.jso
 
 ## Scientific committee
 
-The Scientific Committee section follows the Organising Team and has its own navigation link. Its nine members, titles, affiliations, order and paper-review description follow the supplied committee list. Edit `scientific_committee` in `content.json` to update it. The section uses a responsive text grid without photographs or contact details.
+The Scientific Committee section follows the Organising Team and has its own navigation link. Its nine members, titles, affiliations, order and paper-review description follow the supplied committee list; the user confirmed the corrected name Rohan Kumar Das. Edit `scientific_committee` in `content.json` to update it. Both sections use the same portrait cards, typography and responsive layout. Committee portraits come from the members' personal or institutional profiles, with provenance in `dist/assets/team/sources.json`.
